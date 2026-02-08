@@ -40,30 +40,32 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `1`
 
 Describe the purpose of your survey:
-```
-write your answer here...
+``` 
+The purpose of this survey is to assess which factors contribute most to employee job satifaction. It will assess multiple areas, including work-life balance, supervisor appreciation, pay, career growth, job security, and team culture. The goal is to assess which should be targeted in order to increase employee satisfaction.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population: All entry- and lower-level employees currently employed at the company (could potentially also include previous employees that have left within a certain time period, but I will only include current employees for my example. However, since we are including current employees, I think it would be critical that this survey is done anonymously, otherwise you risk not getting honest answers because employees might worry that it would affect their job security)
+Sampling frame: This depends on whatever list HR is working off, maybe a list of all employee emails. 
+Sampling units: Employees.
+Overall sampling strategy: For this situation, I would use stratified random sampling, where employees are stratified by department. This could help to identify differences between departments.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+For questions 1-6, please select between Strongly Disagree, Disagree, Neither Agree nor Disagree (Neutral), Agree, or Strongly Agree
+1. I receive fair pay for my position.
+2. My direct supervisor appreciates my contributions.
+3. My position offers me good work-life balance.
+4. I have opportunities for advancement.
+5. I feel that my job is secure.
+6. My team is friendly and supportive.
+7. From the following list, please select the most top factor that impacts your job satisfaction: work-life balance, supervisor appreciation, pay, career growth, job security, or team culture
+
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +73,23 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: Two-stage sampling. First, stratified random sampling is conducted, stratified by province/census metropolitan area (CMA), to randomly select households. Then an individual within that household is randomly selected to complete the survey.
+2. Sample size: 40,000 incitation letter to the electronic questionnaire were sent to selected households.
+3. Target population: all persons 15 years of age and older living in the ten provinces of Canada. It excludes full-time (residing for more than six months) residents of institutions.
+4. Sampling frame: landline and cellular telephone numbers from the Census and various administrative sources with Statistics Canada's dwelling frame.
+5. Survey mode(s): Electronic questionnaire or CATI (computer assisted telephone interviewing)
+6. Timeline: Conducted between 2018-09-04 to 2018-12-28
+7. Response rate: 41.9%
+8. Weights: Person weight, the basic weighting factor for analysis at the person level, and bootstrap weights, to account for sampling variability for all of the estimates produced
+9. Data processing: SSPE set of generalized processing steps and utilities. Error detection was done through edits programmed into the CATI system.
+10. Cleaning, imputation, etc: Verification was performed to identify and eliminate potential duplicate records and to drop non-response and out-of-scope records. Except in a few cases, all imputations were made using donor records selected through a score function.
+11. Sources of error: 
+Coverage errors - households without telephones were not covered by the frame.
+Non-response error - including item, partial non-response and total non-response
+Sampling error - from the sampling of the population vs a full census 
+Measurement error - Interviewers may misunderstand instructions, respondents may make errors in answering questions, or the answers may be incorrectly entered into the EQ system
+12. Limitations, known biases, etc: Errors occurring systematically will contribute to biases in the survey estimates, however, significant effort was made to minimize bias by using a well-tested questionnaire, a proven methodology, specialized interviewers and strict quality control.
+13. Link to documentation and any additional sources used: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234, https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/U1AYY0
 ```
 
 ## Rubric
